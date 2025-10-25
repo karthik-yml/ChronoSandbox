@@ -1,0 +1,7 @@
+[project]
+name = "chronosandbox"
+version = "0.1.0"
+description = "ChronoSandbox is a secure and fully isolated Python job scheduling platform that allows users to submit Python scripts along with their custom dependency requirements. The platform ensures safe execution using advanced sandboxing technologies such as gVisor and Firejail, creating an isolated environment for each job to prevent interference with the system or other jobs."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
